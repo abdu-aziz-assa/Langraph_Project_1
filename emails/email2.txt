@@ -1,0 +1,10 @@
+From: logistics@northwindmetals.example
+Subject: Revised ship date PO-1002
+
+Hi team,
+
+Northwind Metals here. Please note that PO-1002 will now deliver on
+March 3, 2027 instead of the original date.
+
+Thanks,
+Sam, Northwind Metals

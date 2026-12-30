@@ -1,0 +1,10 @@
+From: orders@cobaltmachining.example
+Subject: Schedule change
+
+Hello,
+
+Cobalt Machining writing about order PO-1030. We are running behind and
+expect to deliver sometime in early March.
+
+Best,
+Lee, Cobalt Machining
